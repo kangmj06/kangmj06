@@ -20,5 +20,13 @@ AI / Data Analysis · Web/App Development · Python Coding Test
 - **[opensw-androidapp](https://github.com/kangmj06/opensw-androidapp)** — OpenSW Android app development project with Android Studio
 - **[baekjoon-python](https://github.com/kangmj06/baekjoon-python)** — Daily Baekjoon coding test solutions in Python
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kangmj06/kangmj06/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kangmj06/kangmj06/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/kangmj06/kangmj06/output/github-contribution-grid-snake.svg" />
+</picture>
+
 
 
